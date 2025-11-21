@@ -1,3 +1,10 @@
+"""
+El módulo main.py conecta los demás módulos del programa. En este módulo se 
+definen las listas principales que se enviarán a las funciones de los otros 
+módulos. Además, incluye dos usuarios predefinidos con rol de administrador. 
+En main también se gestionan los menús tanto del administrador como del cliente.
+"""
+
 from autenticacion import crear_cuenta, iniciar_sesion
 from cliente import ver_menu, hacer_pedido, ver_historial_cliente
 from admin import registrar_plato, ver_pedidos_admin, eliminar_menu
@@ -63,7 +70,7 @@ def menu_principal():
                     print("1. Agregar nuevo plato al menú del día")
                     print("2. Ver pedidos del día")
                     print("3. Eliminar menú del dia")
-                    print("3. Cerrar sesión")
+                    print("4. Cerrar sesión")
                     opcion_admin = input("Seleccione una opción: ")
 
                     if opcion_admin == "1":
